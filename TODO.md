@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui       | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | --------- | ------- | -------- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Mirantsoa | Fait    |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |           | À faire |          |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |           | À faire |          |
-| [ ] | Connexion à la base configurée et testée                                   |           | À faire |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    |           | À faire |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 |           | À faire |          |
+| ✔    | Tâche                                                                      | Qui       | Statut | Remarque |
+| ---- | -------------------------------------------------------------------------- | --------- | ------ | -------- |
+| [x]  | Dépôt Git créé et partagé avec l'enseignant                                | Mirantsoa | Fait   |          |
+| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mirantsoa | Fait   |          |
+| [x]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Judry     | Fait   |          |
+| [x]  | Connexion à la base configurée et testée                                   | Judry     | Fait   |          |
+| [x ] | Répartition des tâches entre les deux membres du binôme                    | Mirantsoa | Fait   |          |
+| [x]  | Lecture complète du sujet et liste des questions au besoin                 | Judry     | Fait   |          |
 
 ## 1. Conception de la base de données
 
