@@ -13,17 +13,17 @@
 
 ## Identification du groupe
 
-| Champ                             | Valeur                        |
-| --------------------------------- | ----------------------------- |
-| Étudiant 1 : nom, prénom          | RAKOTONIAINA Mirantsoa Nanah  |
-| Étudiant 1 : numéro étudiant      | ETU004949                     |
-| Étudiant 1 : user Git             | mirantsoarakotoniaina282-tech |
-| Étudiant 2 : nom, prénom          | MANDIMBISOA Judry             |
-| Étudiant 2 : numéro étudiant      | ETU005027                     |
-| Étudiant 2 : user Git             | judryp25s-beep                |
-| SGBD choisi (MySQL ou PostgreSQL) | MySQL                         |
-| Lien du dépôt Git                 |                               |
-| Date de dernière mise à jour      |                               |
+| Champ                             | Valeur                                                          |
+| --------------------------------- | --------------------------------------------------------------- |
+| Étudiant 1 : nom, prénom          | RAKOTONIAINA Mirantsoa Nanah                                    |
+| Étudiant 1 : numéro étudiant      | ETU004949                                                       |
+| Étudiant 1 : user Git             | mirantsoarakotoniaina282-tech                                   |
+| Étudiant 2 : nom, prénom          | MANDIMBISOA Judry                                               |
+| Étudiant 2 : numéro étudiant      | ETU005027                                                       |
+| Étudiant 2 : user Git             | judryp25s-beep                                                  |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                                           |
+| Lien du dépôt Git                 | https://github.com/mirantsoarakotoniaina282-tech/prepa-20261214 |
+| Date de dernière mise à jour      |                                                                 |
 
 ## Avancement global
 
@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔   | Tâche                                                                      | Qui | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant                                |     | À faire |          |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
+| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |     | À faire |          |
+| [ ] | Connexion à la base configurée et testée                                   |     | À faire |          |
+| [ ] | Répartition des tâches entre les deux membres du binôme                    |     | À faire |          |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 |     | À faire |          |
 
 ## 1. Conception de la base de données
 
